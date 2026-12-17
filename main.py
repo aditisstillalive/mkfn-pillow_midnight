@@ -13,9 +13,13 @@ CAP_CHARS = 140
 CRITERIA = ("pillow_midnight", "funny", "pillow_voice", "twist_landing", "fresh")
 
 CANDIDATES = [
+    # pass 2: cut "the same thing" so the last word, heads, lands sooner
+    ("search-history turnaround, tight",
+     "Saw you googled 'when to replace your pillow' at 11:58. I've been googling that about heads.",
+     (5, 5, 5, 5, 5)),
     ("search-history turnaround",
      "Saw you googled 'when to replace your pillow' at 11:58. I've been googling the same thing about heads.",
-     (5, 5, 5, 5, 5)),
+     (5, 5, 5, 4, 5)),
     ("the other pillow",
      "I know about the second pillow you hug at 12:01. I'm not mad. I'm just flat.",
      (5, 4, 5, 5, 3)),
